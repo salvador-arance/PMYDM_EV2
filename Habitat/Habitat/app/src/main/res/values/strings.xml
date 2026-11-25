@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Habitat</string>
+    <string name="titulo_main">Habitat - Inmuebles</string>
+    <string name="todos">Todos</string>
+    <string name="alquileres">Alquileres</string>
+    <string name="compras">Compras</string>
+    <string name="detalle">Detalle del Inmueble</string>
+    <string name="imagen_vivienda">Imagen de la vivienda</string>
+    <string name="llamar_propietario">Llamar al propietario</string>
+    <string name="ver_ubicacion">Ver ubicación</string>
+    <string name="compartir_ficha">Compartir ficha</string>
+</resources>
