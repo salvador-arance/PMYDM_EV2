@@ -31,25 +31,24 @@ public class MailAdapter extends RecyclerView.Adapter<MailAdapter.MailHolder> {
 
     public static class MailHolder extends RecyclerView.ViewHolder {
         TextView tvInitials;
-        TextView tvAsunto;
-        TextView tvCuerpo;
+        TextView tvSubject;
+        TextView tvMessage;
 
         public MailHolder(@NonNull View itemView) {
             super(itemView);
             tvInitials = itemView.findViewById(R.id.tvInitials);
-            tvAsunto = itemView.findViewById(R.id.tvAsunto);
-            tvCuerpo = itemView.findViewById(R.id.tvCuerpo);
+            tvSubject = itemView.findViewById(R.id.tvSubject);
+            tvMessage = itemView.findViewById(R.id.tvMessage);
         }
 
         public void assignData(Mail mail, final MailAdapter.OnItemClickListener onItemClickListener) {
             String sender = mail.getSenderName();
-            String initial = (sender == null || sender.isEmpty()) ? "?" : sender.substring(0, 1);
+            String initial = sender.substring(0, 1);
             tvInitials.setText(initial);
-
             tvInitials.setBackgroundTintList(
                     ColorStateList.valueOf(Color.parseColor(mail.getColor())));
-            tvAsunto.setText(mail.getSubject());
-            tvCuerpo.setText(mail.getMessage());
+            tvSubject.setText(mail.getSubject());
+            tvMessage.setText(mail.getMessage());
 
             itemView.setOnClickListener(new View.OnClickListener() {
                 @Override

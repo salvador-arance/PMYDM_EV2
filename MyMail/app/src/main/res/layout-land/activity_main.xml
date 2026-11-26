@@ -15,7 +15,6 @@
         android:layout_height="match_parent"
         android:layout_weight="40" />
 
-    <!-- Línea vertical separadora (opcional) -->
     <View
         android:layout_width="1dp"
         android:layout_height="match_parent"

@@ -46,7 +46,6 @@
             android:textSize="16sp" />
     </LinearLayout>
 
-    <!-- Mensaje completo (aquí NO se recorta) -->
     <TextView
         android:id="@+id/tvMessage"
         android:layout_width="match_parent"
