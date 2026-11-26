@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    tools:context=".activities.MainActivity">
+
+    <fragment
+        android:id="@+id/mailListFragment"
+        android:name="org.cuatrovientos.mymail.fragments.MailListFragment"
+        tools:layout="@layout/fragment_mail_list"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="40" />
+
+    <!-- Línea vertical separadora (opcional) -->
+    <View
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        android:background="?android:attr/listDivider" />
+
+    <fragment
+        android:id="@+id/detailsFragment"
+        android:name="org.cuatrovientos.mymail.fragments.DetailsFragment"
+        tools:layout="@layout/fragment_details"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="60" />
+
+</LinearLayout>
