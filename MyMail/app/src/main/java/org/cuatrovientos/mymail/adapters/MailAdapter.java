@@ -78,6 +78,6 @@ public class MailAdapter extends RecyclerView.Adapter<MailAdapter.MailHolder> {
 
     public interface OnItemClickListener {
         void onItemClick(Mail record);
-        void onPictureClick(int position);
+
     }
 }

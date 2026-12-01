@@ -61,9 +61,7 @@ public class MailListFragment extends Fragment {
                 callback.sendMail(mail);
             }
 
-            @Override
-            public void onPictureClick(int position) {
-            }
+
         });
         recyclerView.setAdapter(adapter);
 
